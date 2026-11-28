@@ -3,7 +3,7 @@ from pydantic import BaseModel, Field, ConfigDict
 from tools.fakers import Fake, fake
 
 
-class Exercise(BaseModel):
+class ExerciseSchema(BaseModel):
     """
     Описание структуры задания.
     """
@@ -22,7 +22,7 @@ class GetExerciseResponseSchema(BaseModel):
     """
     Описание структуры ответа на получение задания..
     """
-    exercise: Exercise
+    exercise: ExerciseSchema
 
 
 class GetExercisesQuerySchema(BaseModel):
@@ -37,7 +37,7 @@ class GetExercisesResponseSchema(BaseModel):
     """
     Описание структуры ответа на получение списка заданий.
     """
-    exercises: list[Exercise]
+    exercises: list[ExerciseSchema]
 
 
 class CreateExerciseRequestSchema(BaseModel):
@@ -58,7 +58,7 @@ class CreateExerciseResponseSchema(BaseModel):
     """
     Описание структуры ответа создания задания.
     """
-    exercise: Exercise
+    exercise: ExerciseSchema
 
 
 class UpdateExerciseRequestSchema(BaseModel):
@@ -79,4 +79,4 @@ class UpdateExerciseResponseSchema(BaseModel):
     """
     Описание структуры ответа обновления задания.
     """
-    exercise: Exercise
+    exercise: ExerciseSchema
