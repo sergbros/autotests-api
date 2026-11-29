@@ -60,7 +60,7 @@ class TestFiles:
     @allure.story(AllureStory.VALIDATE_ENTITY)
     @allure.title("Create file wit empty filename")
     @allure.severity(Severity.BLOCKER)
-    @allure.sub_suite(AllureStory.DELETE_ENTITY)
+    @allure.sub_suite(AllureStory.CREATE_ENTITY)
     def test_create_file_with_empty_filename(self, files_client: FilesClient):
         request = CreateFileRequestSchema(
             filename="",
