@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjAxOjAyLjUwNjMxOCIsInVzZXJfaWQiOiI1MTYyYjAyYy05ZDY4LTQyNTktOWE4OC01OGJlYzgzNDhlZGEifQ.r2uVtq1fO1Zxdw1zcIu9rNqaRJQ2V6M_X8z3f1FJ8Eo' \
+  -H 'content-length: 275' \
+  -H 'content-type: application/json' \
+  -d '{"title":"President almost after car.","maxScore":81,"minScore":22,"description":"Family whom sound record reveal gun surface standard.","estimatedTime":"9 weeks","previewFileId":"fd299a64-c06d-4c97-9465-9a2e16b0264a","createdByUserId":"5162b02c-9d68-4259-9a88-58bec8348eda"}'

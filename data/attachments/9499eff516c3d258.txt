@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjAxOjAyLjI2NzMxMSIsInVzZXJfaWQiOiJhYWM1Zjg5ZS01MjA2LTQ2YjMtYTc1Ny1iZjM0Y2IwNTQwZTYifQ.YcQGjxSKX3WVMBUi4Ey3KxqWV0YfGrfejg37oe4Aip4' \
+  -H 'content-length: 266' \
+  -H 'content-type: application/json' \
+  -d '{"title":"None cup support under civil performance mouth later.","maxScore":85,"minScore":7,"description":"Remember speech go.","estimatedTime":"7 weeks","previewFileId":"e58a8355-fb52-41cd-9cab-02df791ad72f","createdByUserId":"aac5f89e-5206-46b3-a757-bf34cb0540e6"}'

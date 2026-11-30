@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjAxOjAxLjQ4MzA0MSIsInVzZXJfaWQiOiI1ZTc4ODNiYy0yYTVlLTRiNWMtOGI5YS1lM2MxOWE5ZTAxZjUifQ.n0WzqMTcbWfAON6GMMfLXOyKUu6xz7d7_f--c7lVPuk' \
+  -H 'content-length: 257' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Care sea buy trade billion.","maxScore":83,"minScore":4,"description":"Act crime near do participant dream.","estimatedTime":"7 weeks","previewFileId":"763bf85e-3d0c-4ca0-a23b-4bbe7f887a92","createdByUserId":"5e7883bc-2a5e-4b5c-8b9a-e3c19a9e01f5"}'
