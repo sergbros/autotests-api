@@ -66,12 +66,32 @@ jobs:
           path: gh-pages  # Указываем путь для сохранения отчётов
 
       # 9. Шаг для генерации и отображения отчёта Allure
-      - name: Generates Allure Report with history
-        uses: simple-elf/allure-report-action@v1.12  # Используем готовое решение из GitHub Marketplace для генерации Allure отчёта
-        if: always()  # Этот шаг тоже всегда выполняется
-        with:
-          allure_results: allure-results  # Указываем каталог с результатами тестов
-          allure_history: allure-history  # Указываем каталог для истории отчётов Allure
+#      - name: Generates Allure Report with history
+#        uses: simple-elf/allure-report-action@v1.12  # Используем готовое решение из GitHub Marketplace для генерации Allure отчёта
+#        if: always()  # Этот шаг тоже всегда выполняется
+#        with:
+#          allure_results: allure-results  # Указываем каталог с результатами тестов
+#          allure_history: allure-history  # Указываем каталог для истории отчётов Allure
+
+      # 9. Устанавливаем Allure CLI и генерируем отчёт
+      - name: Install Allure CLI and generate report
+        if: always()
+        run: |
+          # Устанавливаем Allure CLI
+          sudo apt-get update
+          sudo apt-get install -y default-jre wget unzip
+          wget https://github.com/allure-framework/allure2/releases/download/2.32.0/allure-2.32.0.zip
+          unzip -q allure-2.32.0.zip -d /opt/
+          sudo ln -s /opt/allure-2.32.0/bin/allure /usr/local/bin/allure
+
+          # Переносим историю предыдущих запусков, если она есть
+          if [ -d "gh-pages/history" ]; then
+            mkdir -p allure-results/history
+            cp -r gh-pages/history/* allure-results/history/ || true
+          fi
+
+          # Генерируем отчёт
+          allure generate allure-results --clean -o allure-history
 
       # 10. Шаг для деплоя отчёта Allure на GitHub Pages, чтобы его можно было просматривать в браузере
       - name: Deploy report to Github Pages
