@@ -1,0 +1,8 @@
+curl -X 'GET' \
+  'http://localhost:8000/api/v1/files/incorrect-file-id' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjA1LjYxMTQ5MyIsInVzZXJfaWQiOiJmMjkzZmIwYS05NTMwLTQyZTktYTQ1Mi1jZTZjMTI3NDg4MzEifQ.LtaToKckGkhF3lman0zL8lakzuG1hbSrWApzoKIjg78'

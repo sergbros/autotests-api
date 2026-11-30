@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAxLjY2MjE1NSIsInVzZXJfaWQiOiJhNWEyNTkyMS02MGUyLTRiY2ItYmJhMC1lNjVjNDNkZjcyOTkifQ.3v630j3iMTaGFYoPgiezXDTZDlHrs9zB5WIOp49QHPI' \
+  -H 'content-length: 356' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Up cell dream billion view pick sister.","courseId":"d76c223c-d82b-4a7d-9712-8583b3ddb1ae","maxScore":94,"minScore":21,"orderIndex":36,"description":"Wall meet mouth that forget election. Catch professor take somebody behavior. Whole speak enough hear.\nReality science finish test book hard. Similar finish poor unit.","estimatedTime":"7 weeks"}'

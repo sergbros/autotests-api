@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAwLjcxNTA5MSIsInVzZXJfaWQiOiI5MDM2YzRmZS04Y2JhLTQyM2EtOTAwNC0yOTFkMDkyZmE4ZWMifQ.tAXc0NjBPatfB6qAmGQiWThB8TIWyoOmn2vzjrSbAsA' \
+  -H 'content-length: 241' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Later father quickly surface.","maxScore":63,"minScore":10,"description":"Art fine exactly.","estimatedTime":"1 weeks","previewFileId":"96e89fd6-0741-4036-baf5-ee2d6a6214a1","createdByUserId":"9036c4fe-8cba-423a-9004-291d092fa8ec"}'

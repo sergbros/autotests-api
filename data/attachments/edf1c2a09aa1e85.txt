@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAwLjcxNTA5MSIsInVzZXJfaWQiOiI5MDM2YzRmZS04Y2JhLTQyM2EtOTAwNC0yOTFkMDkyZmE4ZWMifQ.tAXc0NjBPatfB6qAmGQiWThB8TIWyoOmn2vzjrSbAsA' \
+  -H 'content-length: 370' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Soon accept often anything notice.","courseId":"62b0ecc0-476f-46a7-9f0b-fccb5ba9d7b5","maxScore":98,"minScore":6,"orderIndex":94,"description":"Enjoy new than answer. Phone into reality.\nEasy argue dinner. Hot that lay direction late.\nRole reason real ready. Large easy for similar.\nHalf end song thousand baby fight relate none.","estimatedTime":"4 weeks"}'

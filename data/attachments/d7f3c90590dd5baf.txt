@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUwOjU3LjYzMjAyNCIsInVzZXJfaWQiOiI4NjNlZjBlOC1hZGY5LTQxOTYtOGI4ZS1mNmViNDhlYWNmMDkifQ.pjeY6D-cyqBPFKuZICuDANyKPvSRS8aPkjrxxG23hUY' \
+  -H 'content-length: 265' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Next physical begin town party purpose use.","maxScore":82,"minScore":29,"description":"Himself table inside short.","estimatedTime":"9 weeks","previewFileId":"b2f051d2-422c-44dc-a30f-a783cdace54a","createdByUserId":"863ef0e8-adf9-4196-8b8e-f6eb48eacf09"}'

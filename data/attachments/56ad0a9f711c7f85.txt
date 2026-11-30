@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAxLjk1MzQ0NiIsInVzZXJfaWQiOiI0ZDE1ZjhkYy1iOTFjLTRjZDgtOWRhOS0xNzI0YjIxZTE3NjMifQ.5w0wu_3s_ryJ0r9zzCM9iPx3m9IZksXTuN-a9XQRf0g' \
+  -H 'content-length: 242' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Degree finish dinner room.","maxScore":51,"minScore":24,"description":"Social build science.","estimatedTime":"5 weeks","previewFileId":"7dcf90f9-14d9-4e5a-8fb1-466ac6e18042","createdByUserId":"4d15f8dc-b91c-4cd8-9da9-1724b21e1763"}'

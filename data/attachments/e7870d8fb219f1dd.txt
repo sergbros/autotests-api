@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUwOjU5LjE4MzU5NCIsInVzZXJfaWQiOiIwY2M2MmRmYS0zNTBkLTRjYmUtYWYwNC0yODM3NGY0MTFlMjkifQ.txyP3USNon8u-Ur0Sgi8JL0V4DksPhX0nnDG_0l0-iY' \
+  -H 'content-length: 266' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Again item air stay compare force arrive.","maxScore":72,"minScore":20,"description":"Investment college him listen.","estimatedTime":"9 weeks","previewFileId":"b86df49c-4105-4370-8f36-7bd079ba5c4e","createdByUserId":"0cc62dfa-350d-4cbe-af04-28374f411e29"}'

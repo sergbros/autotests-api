@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/9f5abfd1-89d5-4552-9df8-8651c21559f8' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUwOjU3LjYzMjAyNCIsInVzZXJfaWQiOiI4NjNlZjBlOC1hZGY5LTQxOTYtOGI4ZS1mNmViNDhlYWNmMDkifQ.pjeY6D-cyqBPFKuZICuDANyKPvSRS8aPkjrxxG23hUY' \
+  -H 'content-length: 205' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Energy first others best others play.","maxScore":61,"minScore":17,"description":"Nice until exist. City story member community series. Agreement public say everybody.","estimatedTime":"1 weeks"}'

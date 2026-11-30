@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAxLjY2MjE1NSIsInVzZXJfaWQiOiJhNWEyNTkyMS02MGUyLTRiY2ItYmJhMC1lNjVjNDNkZjcyOTkifQ.3v630j3iMTaGFYoPgiezXDTZDlHrs9zB5WIOp49QHPI' \
+  -H 'content-length: 260' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Us economy reduce participant system.","maxScore":99,"minScore":3,"description":"Hope site list beautiful try.","estimatedTime":"7 weeks","previewFileId":"a7a34232-1554-465d-85cd-76a74e4aa40f","createdByUserId":"a5a25921-60e2-4bcb-bba0-e65c43df7299"}'

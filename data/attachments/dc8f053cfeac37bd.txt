@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUwOjU5LjQ3MTUwMiIsInVzZXJfaWQiOiI2YzJiMDYxOS04MjE4LTRlNGEtODVjOC1kMWFlZDFlZjY3ZTAifQ.yufHMTwBmISy5WEKVU8_-dLSAjzeAyfwfVX52naEbgg' \
+  -H 'content-length: 293' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Six property behind describe end take best he.","maxScore":53,"minScore":27,"description":"Right animal art yeah state often possible behavior.","estimatedTime":"3 weeks","previewFileId":"2475e553-a48f-49f3-9ea3-84699cba39b3","createdByUserId":"6c2b0619-8218-4e4a-85c8-d1aed1ef67e0"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDIwOjUxOjAwLjEyMjc5NSIsInVzZXJfaWQiOiJiYjEwYzk3NS1kMTA0LTRhNTAtYThmYy02NmE1ZTY2MDllYjEifQ.QwkPga1-AcKs4vwwdtHBnsJI_MRCUO3BXmMjaO5eBao' \
+  -H 'content-length: 268' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Recognize describe number drug home player.","maxScore":53,"minScore":13,"description":"Eight picture president tough.","estimatedTime":"9 weeks","previewFileId":"8aa1ecfb-358a-4653-89ae-b990fd259438","createdByUserId":"bb10c975-d104-4a50-a8fc-66a5e6609eb1"}'
