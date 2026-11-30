@@ -56,22 +56,33 @@ jobs:
         run: |
           pytest -m regression --alluredir=allure-results --numprocesses 2  # Запускаем тесты, отмеченные как "regression", генерируем результаты для Allure
 
-      # 8. Шаг для получения истории отчётов Allure, если она существует
-      - name: Get Allure history
-        uses: actions/checkout@v4  # Опять клонируем репозиторий, чтобы получить историю отчётов
-        if: always()  # Всегда выполняем, независимо от успеха или неудачи предыдущих шагов
-        continue-on-error: true  # Если здесь возникнет ошибка, workflow всё равно продолжит выполнение
+      # 8. Загрузка отчётов Allure
+      - name: Upload Allure results
+        if: always()
+        uses: actions/upload-artifact@v4
         with:
-          ref: gh-pages  # Указываем ветку gh-pages для получения отчётов
-          path: gh-pages  # Указываем путь для сохранения отчётов
+          name: allure-results
+          path: allure-results
 
-      # 9. Шаг для генерации и отображения отчёта Allure
-#      - name: Generates Allure Report with history
-#        uses: simple-elf/allure-report-action@v1.12  # Используем готовое решение из GitHub Marketplace для генерации Allure отчёта
-#        if: always()  # Этот шаг тоже всегда выполняется
-#        with:
-#          allure_results: allure-results  # Указываем каталог с результатами тестов
-#          allure_history: allure-history  # Указываем каталог для истории отчётов Allure
+  #Отдельная джоба для формирования отчёта Allure
+  publish-report:
+    if: always()
+    needs: [ run-tests ]
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1.
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Download Allure results
+        uses: actions/download-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results
 
       # 9. Устанавливаем Allure CLI и генерируем отчёт
       - name: Install Allure CLI and generate report
