@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/d9af94ed-cee7-45dd-843c-78bbaa61742e' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjIwOjEzLjI1MjkyMSIsInVzZXJfaWQiOiIxYWYyMTA1ZS1iN2ZjLTRiOTQtYjRhZi05MWEzMjA2N2QxZDkifQ.hpEp_17iYs3Kb3QRAWQmVic910GdmQWIDKaV_VoBsVo' \
+  -H 'content-length: 325' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Design today police during real green sell.","maxScore":70,"minScore":22,"description":"Light television career responsibility exactly. Drive but threat do south study system. Pass culture course cause best best brother old.\nHuman possible tonight culture. Start mind answer listen hit.","estimatedTime":"3 weeks"}'

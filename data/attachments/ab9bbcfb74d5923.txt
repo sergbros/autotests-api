@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjIwOjE1Ljg4NjE4NSIsInVzZXJfaWQiOiJlNjc0ZGVhMC1lYWRhLTRhYjQtYmE5Yy0yNDkzOTUzNDA3ZDcifQ.alOgSu2GqJbpmctrgyU9OmRUu00RL8FB1AevwNAoId8' \
+  -H 'content-length: 251' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Ever war mean past well page here.","maxScore":63,"minScore":5,"description":"However our seat first.","estimatedTime":"3 weeks","previewFileId":"bd8b0e91-b30f-4d60-b129-90a35b064b31","createdByUserId":"e674dea0-eada-4ab4-ba9c-2493953407d7"}'

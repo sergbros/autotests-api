@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjIwOjE3LjA2ODg0MiIsInVzZXJfaWQiOiIyYmM1ZDM0My0wN2QzLTQ3MTktYjE3Zi0xMzA2ZDI4NmI0MDUifQ.28C-1Hc6mCKDJmuOYgzwLnf03_EFSAKFY0o0QmlCobw' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Born international study analysis.","maxScore":87,"minScore":21,"description":"Reality floor end want feeling hope common.","estimatedTime":"1 weeks","previewFileId":"a5fe1bf0-3af3-4f2c-941e-0fc321e42f73","createdByUserId":"2bc5d343-07d3-4719-b17f-1306d286b405"}'

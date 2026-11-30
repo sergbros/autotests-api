@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjIwOjE1LjYxMjAyMiIsInVzZXJfaWQiOiJmYjNmODA2OS0wNzcxLTRmZDItOWZiMi1mZmIxNTUxODJkNjYifQ.VODatBoH2q4kVhH-so-y5wfZJxvJ4r7EjxiDzpKFhgQ' \
+  -H 'content-length: 259' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Or suggest reality.","maxScore":86,"minScore":24,"description":"Determine us able agent itself myself answer.","estimatedTime":"9 weeks","previewFileId":"0440edb2-e074-4f80-a950-6003fc33b9ad","createdByUserId":"fb3f8069-0771-4fd2-9fb2-ffb155182d66"}'
