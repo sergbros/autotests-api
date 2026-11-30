@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjQ1OjAxLjExNzQ1NCIsInVzZXJfaWQiOiIzZTA4MWYxMS0zYTViLTRhZTctYjdmOC0zZWM2NWIwZjNmNDcifQ.OdWW4JzHaJp2hs2P_upvIdV3_VYGzqxxVUkVLcNARAI' \
+  -H 'content-length: 257' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Left million daughter.","maxScore":66,"minScore":20,"description":"Record put foot former clear collection.","estimatedTime":"4 weeks","previewFileId":"67c5d3d7-0ae0-4b5b-a612-4f5964b3cbbe","createdByUserId":"3e081f11-3a5b-4ae7-b7f8-3ec65b0f3f47"}'

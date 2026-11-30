@@ -1,0 +1,13 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make DELETE request to http://localhost:8000/api/v1/files/fa586fba-4871-44f1-ab2a-2197b2644b54
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files/fa586fba-4871-44f1-ab2a-2197b2644b54
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/files/fa586fba-4871-44f1-ab2a-2197b2644b54
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 404 Not Found from http://localhost:8000/api/v1/files/fa586fba-4871-44f1-ab2a-2197b2644b54
+INFO     FILES_ASSERTIONS:files.py:131 Check file not found response
+INFO     ERRORS_ASSERTIONS:errors.py:64 Check internal error response
+INFO     BASE_ASSERTIONS:schema.py:20 Validating JSON schema

@@ -1,0 +1,17 @@
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_CLIENT:event_hooks.py:31 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_CLIENT:event_hooks.py:31 Make DELETE request to http://localhost:8000/api/v1/exercises/0a4af880-9901-491c-b096-50ca2cfb4183
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 200 OK from http://localhost:8000/api/v1/exercises/0a4af880-9901-491c-b096-50ca2cfb4183
+INFO     HTTP_CLIENT:event_hooks.py:31 Make GET request to http://localhost:8000/api/v1/exercises/0a4af880-9901-491c-b096-50ca2cfb4183
+INFO     HTTP_CLIENT:event_hooks.py:41 Got response 404 Not Found from http://localhost:8000/api/v1/exercises/0a4af880-9901-491c-b096-50ca2cfb4183
+INFO     EXERCISES_ASSERTIONS:exercises.py:125 Check exercise not found response
+INFO     ERRORS_ASSERTIONS:errors.py:64 Check internal error response
+INFO     BASE_ASSERTIONS:schema.py:20 Validating JSON schema

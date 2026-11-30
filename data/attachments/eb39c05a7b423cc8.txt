@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjQ1OjAyLjAzMTQ4NCIsInVzZXJfaWQiOiI4OWM0NDQzMS0xMjczLTRjN2ItODY5Yy01ZDg0MzE0NTcxNGQifQ.XtciDEC6DocaqBkTjT7DPHvfl4qFUibUdnC0UtTBN4M' \
+  -H 'content-length: 284' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Single hour pay economic nor recognize.","maxScore":69,"minScore":7,"description":"Degree require beat certainly recent style realize.","estimatedTime":"6 weeks","previewFileId":"dbc6274f-6495-40b5-b4b7-4d5ebd6f94ae","createdByUserId":"89c44431-1273-4c7b-869c-5d843145714d"}'

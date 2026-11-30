@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjQ0OjU4LjQ4Nzc2NiIsInVzZXJfaWQiOiJiZjY4ZjI1YS1kYjA2LTRlOTEtOGYxNC1kOGQwOTY0MTY3OTkifQ.4nVZ4SqTh-2S--UBv3ccD8kEspw58IA2i0KVxBLNMic' \
+  -H 'content-length: 283' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Forget group worker American knowledge may.","maxScore":96,"minScore":7,"description":"Then necessary later fish man Democrat memory.","estimatedTime":"4 weeks","previewFileId":"bea07729-fd2c-47a9-9829-cd9408787567","createdByUserId":"bf68f25a-db06-4e91-8f14-d8d096416799"}'

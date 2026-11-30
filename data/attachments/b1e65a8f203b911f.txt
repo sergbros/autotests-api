@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.29.0' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTExLTMwVDE5OjQ0OjU4Ljc2MTEwNyIsInVzZXJfaWQiOiIxNjFjODE2Mi0yZjc3LTRlMDItYmFiYi1hMzc1MWQyNzUxNjMifQ.ZBlD8_Ihbykh2Pm0MtumTw1A1PrG7EzCYnHVGTKy2YA' \
+  -H 'content-length: 272' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Evidence number impact few nothing group feeling.","maxScore":68,"minScore":14,"description":"Author effect record better.","estimatedTime":"7 weeks","previewFileId":"bd72efc4-e2fd-4bf0-8398-9c45843ed16f","createdByUserId":"161c8162-2f77-4e02-babb-a3751d275163"}'
