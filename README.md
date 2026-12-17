@@ -15,5 +15,3 @@
 валидация ответов по **JSON Schema**, 
 
 анализ покрытия API через **swagger-coverage-tool** 
-
-и подключение **AI Review** к ревью кода в Pull Request.
